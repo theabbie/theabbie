@@ -30,6 +30,10 @@ https://theabbie.github.io
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=theabbie&theme=github_dark" alt="TheAbbie's github stats" />
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=theabbie&theme=github_dark" alt="TheAbbie's top languages" />
 
+<!-- u8views:start -->
+[![theabbie profile views](https://u8views.com/api/v1/github/profiles/17960677/views/day-week-month-total-count.svg)](https://u8views.com/github/theabbie)
+<!-- u8views:end -->
+
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theabbie&theme=github_dark)
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=theabbie&theme=github_dark)
